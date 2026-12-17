@@ -10,7 +10,7 @@ This profile brings together research scripts, analysis workflows, and learning 
 | --- | --- |
 | [MASLD_FG_paper](https://github.com/JuanmaMedina/MASLD_FG_paper) | Curation of metabolic gene-families and quantification in metagenomic stool samples from liver disease patients (MASLD, cirrhosis). |
 | [GM_IBD](https://github.com/JuanmaMedina/GM_IBD) | Microbiome, metataxonomic, and metabolomic analyses related to SCFA-producing pathways, specially propiante, in IBD. |
-| [RLX](https://github.com/JuanmaMedina/RLX) | A workflow for plasmid conjugation analysis in environmental metagenomes through RLX and ARG quantification. |
+| [environmental_MG](https://github.com/JuanmaMedina/RLX) | A workflow for plasmid conjugation analysis in environmental metagenomes through RLX and ARG quantification. |
 | [idisba](https://github.com/JuanmaMedina/idisba) | Copy-number analysis in human sequencing data, including an exome workflow and separate WGS scripts. |
 | [ICMM](https://github.com/JuanmaMedina/ICMM) | Genomics, RNA-seq, enhancer, and chromosome-analysis scripts. |
 | [Enhancers_transcriptomics](https://github.com/JuanmaMedina/Enhancers_transcriptomics) | Drosophila enhancer and promoter analyses using transcriptomics and STARR-seq overlaps. |
